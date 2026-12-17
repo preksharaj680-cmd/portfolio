@@ -17,6 +17,8 @@ html { scroll-behavior: smooth; }
 body {
   font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
   background: var(--bg);
+  background-color: #0f172a;
+  transition: background-color 0.8s ease;
   color: var(--text);
   line-height: 1.6;
 }
@@ -174,6 +176,7 @@ main, .nav, .marquee, .footer { position: relative; z-index: 1; }
   transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
 .btn:hover { transform: translateY(-2px); text-decoration: none; }
+.btn--small { padding: 0.4rem 1rem; font-size: 0.85rem; margin-top: 0.9rem; display: inline-block; }
 .btn--primary { background: var(--accent); color: #0f172a; }
 .btn--primary:hover { box-shadow: 0 6px 20px rgba(56, 189, 248, 0.35); }
 .btn--ghost { border: 1px solid var(--surface); color: var(--text); }
@@ -216,7 +219,7 @@ main, .nav, .marquee, .footer { position: relative; z-index: 1; }
 
 /* SECTIONS */
 .section { max-width: var(--max); margin: 0 auto; padding: 4rem 2rem; }
-.section--alt { background: var(--bg-alt); max-width: none; }
+.section--alt { max-width: none; }
 .section--alt > * { max-width: var(--max); margin-left: auto; margin-right: auto; }
 .section__title { font-size: 2rem; margin-bottom: 1.5rem; }
 .section__title--sub { margin-top: 2.5rem; }
@@ -263,6 +266,53 @@ main, .nav, .marquee, .footer { position: relative; z-index: 1; }
   overflow: hidden;
 }
 .svg-art { display: block; width: 100%; height: auto; }
+
+/* Traffic simulation animations */
+.amb-move { animation: ambMove 7s linear infinite; }
+@keyframes ambMove {
+  0%   { transform: translateX(-60px); opacity: 0; }
+  10%  { opacity: 1; }
+  82%  { opacity: 1; }
+  100% { transform: translateX(320px); opacity: 0; }
+}
+.car-move-r { animation: carMoveR 9s linear infinite; }
+.car-move-l { animation: carMoveL 8s linear infinite; animation-delay: -3s; }
+@keyframes carMoveR {
+  0%   { transform: translateX(-60px); opacity: 0; }
+  12%  { opacity: 1; }
+  85%  { opacity: 1; }
+  100% { transform: translateX(320px); opacity: 0; }
+}
+@keyframes carMoveL {
+  0%   { transform: translateX(320px); opacity: 0; }
+  12%  { opacity: 1; }
+  85%  { opacity: 1; }
+  100% { transform: translateX(-60px); opacity: 0; }
+}
+.blink { animation: blink 0.8s steps(2, jump-none) infinite; }
+.blink--b { animation-delay: -0.4s; }
+.blink { animation: blink 0.8s steps(2, jump-none) infinite; }
+.blink--b { animation-delay: -0.4s; }
+@keyframes blink {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0.15; }
+}
+.sig-green {
+  animation: sigGreen 7s linear infinite;
+}
+.sig-red {
+  animation: sigRed 7s linear infinite;
+}
+@keyframes sigGreen {
+  0%, 10%  { opacity: 0; }
+  12%, 80% { opacity: 1; }
+  82%, 100% { opacity: 0; }
+}
+@keyframes sigRed {
+  0%, 10%  { opacity: 1; }
+  12%, 80% { opacity: 0; }
+  82%, 100% { opacity: 1; }
+}
 
 /* TIMELINE */
 .timeline { display: grid; gap: 1.5rem; }
@@ -326,15 +376,7 @@ main, .nav, .marquee, .footer { position: relative; z-index: 1; }
   padding: 0.2rem 0.7rem;
   letter-spacing: 0.03em;
 }
-.ai-strip {
-  margin-top: 2rem;
-  border-radius: var(--radius);
-  overflow: hidden;
-  border: 1px solid #475569;
-  background: rgba(11, 18, 32, 0.6);
-}
 .ai-strip .svg-art { display: block; width: 100%; height: auto; }
-
 /* SKILLS — compact */
 .skill-groups {
   display: grid;

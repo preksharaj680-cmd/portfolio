@@ -22,10 +22,39 @@ sections.forEach((el) => {
   observer.observe(el);
 });
 
-// Scroll progress bar
+// Scroll progress bar + section themes + orb parallax
 const progressBar = document.getElementById("progressBar");
+const orb1 = document.querySelector(".bg-orb--1");
+const orb2 = document.querySelector(".bg-orb--2");
+
+const THEMES = {
+  hero: "#0f172a",
+  about: "#101a30",
+  projects: "#1d1045",
+  experience: "#0a2129",
+  skills: "#141a3a",
+  education: "#0e1830",
+  contact: "#0d1e33",
+};
+const themeSections = document.querySelectorAll(".hero, section[id]");
+
 window.addEventListener("scroll", () => {
   const scrolled = window.scrollY;
   const total = document.documentElement.scrollHeight - window.innerHeight;
-  progressBar.style.width = total > 0 ? (scrolled / total) * 100 + "%" : "0%";
+  const progress = total > 0 ? scrolled / total : 0;
+  progressBar.style.width = progress * 100 + "%";
+
+  // Section-wise background theme
+  const marker = scrolled + window.innerHeight * 0.35;
+  let active = "hero";
+  themeSections.forEach((el) => {
+    if (el.offsetTop <= marker) {
+      active = el.id || "hero";
+    }
+  });
+  document.body.style.backgroundColor = THEMES[active] || THEMES.hero;
+
+  // Parallax on floating orbs
+  if (orb1) orb1.style.translate = `0 ${scrolled * 0.12}px`;
+  if (orb2) orb2.style.translate = `0 ${-scrolled * 0.08}px`;
 });
