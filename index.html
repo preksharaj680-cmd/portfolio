@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Preksha B M — Software Developer</title>
+  <meta name="description" content="Portfolio of Preksha B M, MCA graduate specializing in Web Development and AI/ML." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-orb bg-orb--1" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb--2" aria-hidden="true"></div>
+  <div class="progress-bar" id="progressBar" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a class="nav__logo" href="#top">preksha<span>.dev</span></a>
+    <nav class="nav__links">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact" class="nav__cta">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__inner">
+        <p class="hero__greeting">Hi, I'm</p>
+        <h1 class="hero__name">Preksha B M</h1>
+        <h2 class="hero__role">Software Developer</h2>
+        <p class="hero__tagline">
+          MCA graduate specializing in Web Development and Artificial Intelligence.
+          I build things that solve real problems — from smarter traffic systems to
+          music that understands your mood.
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#projects">View My Work</a>
+          <a class="btn btn--ghost"
+             href="https://www.linkedin.com/in/preksha-bm-2859b825a"
+             target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+        <ul class="hero__meta">
+          <li>Bangalore, Karnataka</li>
+          <li><a href="mailto:preksharaj680@gmail.com">preksharaj680@gmail.com</a></li>
+        </ul>
+      </div>
+      <div class="hero__visual" aria-hidden="true">
+        <!-- Decorative animated code window -->
+        <div class="code-window">
+          <div class="code-window__bar">
+            <span></span><span></span><span></span>
+          </div>
+          <pre class="code-window__body"><code><span class="c-kw">def</span> <span class="c-fn">solve_problem</span>(challenge):
+    <span class="c-cm"># Preksha B M — always learning</span>
+    idea = <span class="c-str">"innovate"</span>
+    <span class="c-kw">while</span> challenge:
+        solution = build(idea)
+        test(solution)
+        idea = improve(idea)
+    <span class="c-kw">return</span> solution</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Java</span><span>Python</span><span>React</span><span>SQL</span>
+        <span>JavaScript</span><span>Docker</span><span>Git</span><span>DevOps</span>
+        <span>AI / ML</span><span>Full Stack</span>
+        <span>Java</span><span>Python</span><span>React</span><span>SQL</span>
+        <span>JavaScript</span><span>Docker</span><span>Git</span><span>DevOps</span>
+        <span>AI / ML</span><span>Full Stack</span>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <h2 class="section__title">About Me</h2>
+      <div class="section__body">
+        <p>
+          I'm a motivated MCA graduate with a specialization in Web Development and
+          Artificial Intelligence. During my Junior Software Developer internship, I
+          gained practical experience across the full software development lifecycle —
+          from writing clean frontend components to working in agile teams with version
+          control. I'm certified in Data Analytics and Database Administration, which
+          gives me a strong foundation in programming, databases, and problem-solving.
+        </p>
+        <p>
+          I'm eager to begin my career as a Software Developer and contribute to
+          innovative projects while continuously learning and growing in a
+          professional environment.
+        </p>
+        <div class="about__grid">
+          <div class="about__item">
+            <strong>CGPA 9.0</strong>
+            <span>MCA, BIT Bengaluru</span>
+          </div>
+          <div class="about__item">
+            <strong>3</strong>
+            <span>Internships &amp; work roles</span>
+          </div>
+          <div class="about__item">
+            <strong>AI + Web</strong>
+            <span>Core focus areas</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section section--alt">
+      <h2 class="section__title">Projects</h2>
+      <div class="cards">
+
+        <article class="card project">
+          <div class="project__visual" aria-hidden="true">
+            <!-- Traffic simulation illustration -->
+            <svg viewBox="0 0 400 170" class="svg-art">
+              <defs>
+                <linearGradient id="road" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#1e293b"/><stop offset="1" stop-color="#0f172a"/>
+                </linearGradient>
+              </defs>
+              <rect width="400" height="170" fill="url(#road)"/>
+              <!-- city grid -->
+              <g stroke="#334155" stroke-width="1">
+                <line x1="0" y1="42" x2="400" y2="42"/><line x1="0" y1="128" x2="400" y2="128"/>
+                <line x1="100" y1="0" x2="100" y2="170"/><line x1="300" y1="0" x2="300" y2="170"/>
+              </g>
+              <!-- lanes -->
+              <line x1="0" y1="85" x2="400" y2="85" stroke="#fbbf24" stroke-width="2" stroke-dasharray="10 8" opacity="0.6"/>
+              <!-- normal cars -->
+              <g>
+                <rect x="30" y="55" width="36" height="17" rx="5" fill="#38bdf8"/>
+                <rect x="36" y="49" width="22" height="10" rx="3" fill="#7dd3fc"/>
+                <circle cx="42" cy="75" r="4.5" fill="#0b1220"/><circle cx="54" cy="75" r="4.5" fill="#0b1220"/>
+                <rect x="150" y="98" width="36" height="17" rx="5" fill="#a78bfa"/>
+                <rect x="156" y="92" width="22" height="10" rx="3" fill="#c4b5fd"/>
+                <circle cx="162" cy="118" r="4.5" fill="#0b1220"/><circle cx="174" cy="118" r="4.5" fill="#0b1220"/>
+                <rect x="250" y="55" width="36" height="17" rx="5" fill="#34d399"/>
+                <rect x="256" y="49" width="22" height="10" rx="3" fill="#6ee7b7"/>
+                <circle cx="262" cy="75" r="4.5" fill="#0b1220"/><circle cx="274" cy="75" r="4.5" fill="#0b1220"/>
+              </g>
+              <!-- emergency vehicle with beacon -->
+              <g>
+                <rect x="315" y="18" width="46" height="20" rx="5" fill="#f87171"/>
+                <rect x="322" y="11" width="28" height="11" rx="3" fill="#fca5a5"/>
+                <circle cx="328" cy="41" r="5" fill="#0b1220"/><circle cx="346" cy="41" r="5" fill="#0b1220"/>
+                <circle cx="330" cy="14" r="4" fill="#fbbf24"><animate attributeName="opacity" values="1;0.2;1" dur="0.7s" repeatCount="indefinite"/></circle>
+                <circle cx="344" cy="14" r="4" fill="#38bdf8"><animate attributeName="opacity" values="0.2;1;0.2" dur="0.7s" repeatCount="indefinite"/></circle>
+                <text x="338" y="6" text-anchor="middle" fill="#f87171" font-size="9" font-family="monospace">EMERGENCY</text>
+              </g>
+              <!-- signal cleared path -->
+              <path d="M338 60 L338 82" stroke="#34d399" stroke-width="3" stroke-dasharray="4 4" opacity="0.8"/>
+              <text x="200" y="158" text-anchor="middle" fill="#64748b" font-size="10" font-family="monospace">RL agent prioritizes emergency route — SUMO + V2X</text>
+            </svg>
+          </div>
+          <div class="card__date">Feb 2026</div>
+          <h3 class="card__title">Emergency Vehicle Prioritization Using RL &amp; V2X-Aided SUMO</h3>
+          <p class="card__desc">
+            A smart-traffic research project that uses <strong>Reinforcement Learning</strong> to
+            dynamically prioritize emergency vehicles (ambulances, fire trucks) on the road
+            network. Vehicles communicate through <strong>V2X (Vehicle-to-Everything)</strong>
+            messaging, and the whole scenario is simulated and tested in <strong>SUMO</strong>,
+            a Python-based traffic simulation platform.
+          </p>
+          <ul class="card__list">
+            <li>Improved traffic flow efficiency and minimized congestion during emergency response situations.</li>
+            <li>Worked with Python-based traffic simulation and automation tools for model implementation and testing.</li>
+            <li>The RL agent learns which intersections and lanes to clear so emergency vehicles reach their destination faster.</li>
+          </ul>
+        </article>
+
+        <article class="card project">
+          <div class="project__visual" aria-hidden="true">
+            <!-- Emotion-to-music illustration -->
+            <svg viewBox="0 0 400 170" class="svg-art">
+              <defs>
+                <radialGradient id="camGlow" cx="0.5" cy="0.5" r="0.6">
+                  <stop offset="0" stop-color="#818cf8" stop-opacity="0.35"/>
+                  <stop offset="1" stop-color="#0b1220" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+              <rect width="400" height="170" fill="#0b1220"/>
+              <!-- camera frame -->
+              <rect x="35" y="20" width="140" height="130" rx="14" fill="url(#camGlow)" stroke="#818cf8" stroke-width="2"/>
+              <circle cx="105" cy="85" r="40" fill="none" stroke="#818cf8" stroke-width="2.5" stroke-dasharray="6 5"/>
+              <circle cx="92" cy="76" r="4.5" fill="#818cf8"/><circle cx="118" cy="76" r="4.5" fill="#818cf8"/>
+              <path d="M90 100 Q105 111 120 100" stroke="#818cf8" stroke-width="3" fill="none" stroke-linecap="round"/>
+              <text x="105" y="160" text-anchor="middle" fill="#64748b" font-size="9" font-family="monospace">emotion detected</text>
+              <!-- scanning line -->
+              <line x1="45" y1="85" x2="135" y2="85" stroke="#38bdf8" stroke-width="1.5" opacity="0.7">
+                <animate attributeName="y1" values="45;125;45" dur="2.4s" repeatCount="indefinite"/>
+                <animate attributeName="y2" values="45;125;45" dur="2.4s" repeatCount="indefinite"/>
+              </line>
+              <!-- arrow -->
+              <path d="M185 85 L225 85" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrow2)"/>
+              <defs><marker id="arrow2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#38bdf8"/></marker></defs>
+              <!-- equalizer + notes -->
+              <g fill="#38bdf8">
+                <rect x="240" y="100" width="9" height="32" rx="2"><animate attributeName="height" values="32;14;32" dur="1s" repeatCount="indefinite"/><animate attributeName="y" values="100;118;100" dur="1s" repeatCount="indefinite"/></rect>
+                <rect x="256" y="82" width="9" height="50" rx="2"><animate attributeName="height" values="50;22;50" dur="0.8s" repeatCount="indefinite"/><animate attributeName="y" values="82;110;82" dur="0.8s" repeatCount="indefinite"/></rect>
+                <rect x="272" y="70" width="9" height="62" rx="2"><animate attributeName="height" values="62;28;62" dur="1.2s" repeatCount="indefinite"/><animate attributeName="y" values="70;104;70" dur="1.2s" repeatCount="indefinite"/></rect>
+                <rect x="288" y="92" width="9" height="40" rx="2"><animate attributeName="height" values="40;15;40" dur="0.9s" repeatCount="indefinite"/><animate attributeName="y" values="92;117;92" dur="0.9s" repeatCount="indefinite"/></rect>
+                <rect x="304" y="105" width="9" height="27" rx="2"><animate attributeName="height" values="27;10;27" dur="1.1s" repeatCount="indefinite"/><animate attributeName="y" values="105;122;105" dur="1.1s" repeatCount="indefinite"/></rect>
+              </g>
+              <text x="272" y="160" text-anchor="middle" fill="#64748b" font-size="9" font-family="monospace">mood-matched playlist</text>
+            </svg>
+          </div>
+          <div class="card__date">Jul 2025</div>
+          <h3 class="card__title">Musical Recommendation Based on Facial Expression</h3>
+          <p class="card__desc">
+            An intelligent music recommendation system that reads a user's <strong>facial
+            expression</strong> through the camera, detects their emotion (happy, sad, calm,
+            energetic, etc.), and recommends songs that match their current mood — no
+            manual searching needed.
+          </p>
+          <ul class="card__list">
+            <li>Developed an intelligent music recommendation system that suggests songs based on users' facial expressions and emotions.</li>
+            <li>Improved user experience by automating mood-based music selection and recommendation.</li>
+            <li>Combines computer vision for emotion detection with a recommendation engine that maps emotions to music genres and tracks.</li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+      <h2 class="section__title">Experience</h2>
+      <div class="timeline">
+        <div class="timeline__item">
+          <div class="timeline__head">
+            <span class="timeline__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+            </span>
+            <div>
+              <div class="timeline__date">Aug 2026 – Present</div>
+              <h3 class="timeline__title">BGV Trainee</h3>
+            </div>
+          </div>
+          <p class="timeline__org">Quantum World IT Pvt Ltd</p>
+          <p class="card__desc">
+            Worked as a BGV Trainee in the US IT recruitment domain, getting hands-on
+            exposure to how the <strong>US hiring process</strong> works — from screening
+            and verifying candidate profiles to understanding how candidates are matched
+            against US client requirements. This role built my understanding of global recruitment
+            standards, compliance-driven verification, and how IT professionals are
+            placed with US companies.
+          </p>
+          <div class="timeline__visual" aria-hidden="true">
+            <svg viewBox="0 0 400 90" class="svg-art">
+              <rect width="400" height="90" rx="10" fill="#0b1220"/>
+              <!-- document -->
+              <g>
+                <rect x="40" y="15" width="60" height="60" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+                <line x1="52" y1="30" x2="88" y2="30" stroke="#64748b" stroke-width="3" stroke-linecap="round"/>
+                <line x1="52" y1="42" x2="88" y2="42" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+                <line x1="52" y1="54" x2="74" y2="54" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+                <circle cx="78" cy="62" r="9" fill="none" stroke="#34d399" stroke-width="2"/>
+                <path d="M74 62 l3 3 l5 -6" stroke="#34d399" stroke-width="2" fill="none" stroke-linecap="round"/>
+              </g>
+              <!-- arrows -->
+              <path d="M110 45 L140 45" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrow3)"/>
+              <defs><marker id="arrow3" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#38bdf8"/></marker></defs>
+              <!-- shield + US -->
+              <g>
+                <path d="M200 18 L236 30 V52 C236 66 220 76 200 82 C180 76 164 66 164 52 V30 Z" fill="#1e293b" stroke="#818cf8" stroke-width="2"/>
+                <path d="M178 48 l8 8 l16 -16" stroke="#34d399" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+              </g>
+              <path d="M246 45 L276 45" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrow3)"/>
+              <!-- person -->
+              <g>
+                <circle cx="320" cy="38" r="12" fill="#1e293b" stroke="#fbbf24" stroke-width="2"/>
+                <path d="M300 72 C300 60 308 56 320 56 C332 56 340 60 340 72" fill="#1e293b" stroke="#fbbf24" stroke-width="2"/>
+                <circle cx="352" cy="50" r="4" fill="#34d399"><animate attributeName="opacity" values="1;0.3;1" dur="1.4s" repeatCount="indefinite"/></circle>
+              </g>
+              <text x="200" y="84" text-anchor="middle" fill="#64748b" font-size="9" font-family="monospace">documents → verified → cleared for US client</text>
+            </svg>
+          </div>
+          <ul class="card__list">
+            <li>Learned the BGV verification process in the US IT hiring pipeline.</li>
+            <li>Developed strong communication and stakeholder-management skills.</li>
+          </ul>
+        </div>
+        <div class="timeline__item">
+          <div class="timeline__head">
+            <span class="timeline__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </span>
+            <div>
+              <div class="timeline__date">Feb 2026 – May 2026</div>
+              <h3 class="timeline__title">Junior Software Developer Intern</h3>
+            </div>
+          </div>
+          <p class="timeline__org">Edutainer Pvt. Ltd — Bangalore</p>
+          <ul class="card__list">
+            <li>Gained hands-on experience in the software development lifecycle (SDLC), version control, and agile development practices.</li>
+            <li>Demonstrated strong problem-solving, teamwork, and communication skills in a fast-paced development environment.</li>
+            <li>Worked with real codebases, participated in sprint planning, and contributed to features following industry coding standards.</li>
+          </ul>
+        </div>
+        <div class="timeline__item">
+          <div class="timeline__head">
+            <span class="timeline__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </span>
+            <div>
+              <div class="timeline__date">Sep 2025 – Nov 2025</div>
+              <h3 class="timeline__title">Web Development Intern</h3>
+            </div>
+          </div>
+          <p class="timeline__org">Scoss Services — Tumkur</p>
+          <ul class="card__list">
+            <li>Contributed to the development of the official company website with a focus on homepage design and UI components.</li>
+            <li>Implemented reusable frontend components and improved website responsiveness across devices.</li>
+            <li>Collaborated with the design and backend teams to deliver a polished, mobile-friendly company site.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section section--alt">
+      <h2 class="section__title">Technical Skills</h2>
+      <div class="skill-groups">
+        <div class="skill-group">
+          <h3>Programming</h3>
+          <div class="chips">
+            <span class="chip">Core Java</span><span class="chip">MySQL</span><span class="chip">Python</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Web Development</h3>
+          <div class="chips">
+            <span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span>
+            <span class="chip">DBMS</span><span class="chip">Full Stack Development</span><span class="chip">React JS</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Tools &amp; Technologies</h3>
+          <div class="chips">
+            <span class="chip">VS Code</span><span class="chip">Eclipse IDE</span><span class="chip">Xilinx</span>
+            <span class="chip">Git</span><span class="chip">Docker</span><span class="chip">DevOps</span>
+          </div>
+        </div>
+      </div>
+
+      <h2 class="section__title section__title--sub">Certifications</h2>
+      <ul class="cert-list">
+        <li>Oracle Database Administration, Data Science &amp; ML — L&amp;T</li>
+        <li>R Programming — Infosys Springboard</li>
+        <li>Data Analytics with Python — NPTL</li>
+      </ul>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section">
+      <h2 class="section__title">Education</h2>
+      <div class="cards">
+        <article class="card edu-card">
+          <div class="edu-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg>
+          </div>
+          <h3 class="card__title">Bangalore Institute of Technology</h3>
+          <p class="timeline__org">Bengaluru, Karnataka</p>
+          <p class="edu-card__degree">Masters of Computer Application — Web Development, AI &amp; ML</p>
+          <p class="edu-card__meta">2024 – 2026 &nbsp;·&nbsp; CGPA: 9.0</p>
+        </article>
+        <article class="card edu-card">
+          <div class="edu-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          </div>
+          <h3 class="card__title">Seshadri Puram College</h3>
+          <p class="timeline__org">Tumakuru, Karnataka</p>
+          <p class="edu-card__degree">Bachelor of Computer Application</p>
+          <p class="edu-card__meta">2021 – 2024 &nbsp;·&nbsp; CGPA: 8.95</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section section--alt">
+      <h2 class="section__title">Get In Touch</h2>
+      <div class="section__body">
+        <p>Open to Software Developer roles and exciting projects. Let's connect!</p>
+        <ul class="contact-list">
+          <li>Email: <a href="mailto:preksharaj680@gmail.com">preksharaj680@gmail.com</a></li>
+          <li>LinkedIn: <a href="https://www.linkedin.com/in/preksha-bm-2859b825a" target="_blank" rel="noopener">preksha-bm-2859b825a</a></li>
+          <li>Location: Bangalore, Karnataka, India</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Preksha B M. Built with HTML, CSS &amp; JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
